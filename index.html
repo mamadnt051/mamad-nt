@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MAMAD NT | دانش اموز ریاضی و کامپیوتر</title>
+<meta name="description" content="سایت شخصی ممد NT — دانش اموزی ریاضی و کامپیوتر، علاقه‌مند به الگوریتم، هوش مصنوعی و توسعه نرم‌افزار." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- پس‌زمینه شبکه گراف (ریاضی + کامپیوتر) -->
+<canvas id="network-canvas"></canvas>
+<div class="grain"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ناوبری -->
+<header class="nav" id="nav">
+  <a href="#hero" class="nav__logo">MAMAD<span>.</span>NT</a>
+  <nav class="nav__links">
+    <a href="#about" data-nav>درباره من</a>
+    <a href="#skills" data-nav>مهارت‌ها</a>
+    <a href="#projects" data-nav>پروژه‌ها</a>
+    <a href="#contact" data-nav>تماس</a>
+  </nav>
+  <button class="nav__toggle" id="navToggle" aria-label="باز کردن منو" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- هیرو -->
+<section id="hero" class="hero">
+  <div class="hero__symbols" aria-hidden="true">
+    <span style="--x:8%; --y:22%; --d:0s;">∑</span>
+    <span style="--x:85%; --y:18%; --d:1.4s;">π</span>
+    <span style="--x:12%; --y:78%; --d:2.1s;">∫</span>
+    <span style="--x:90%; --y:70%; --d:0.8s;">√</span>
+    <span style="--x:78%; --y:42%; --d:3s;">λ</span>
+    <span style="--x:18%; --y:48%; --d:1.9s;">{ }</span>
+    <span style="--x:50%; --y:88%; --d:2.6s;">&lt;/&gt;</span>
+    <span style="--x:60%; --y:12%; --d:0.4s;">∞</span>
+  </div>
+
+  <div class="hero__content">
+    <p class="eyebrow">دانش اموز ریاضی و کامپیوتر</p>
+    <h1 class="hero__title">MAMAD<span class="dot">.</span>NT</h1>
+    <p class="hero__tagline">جایی که منطق ریاضی با دنیای کد گره می‌خورد</p>
+    <div class="hero__cta">
+      <a href="#projects" class="btn btn--primary">مشاهده پروژه‌ها</a>
+      <a href="#contact" class="btn btn--ghost">تماس با من</a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="اسکرول به پایین">
+    <span class="scroll-cue__line"></span>
+    اسکرول کن
+  </a>
+</section>
+
+<main>
+
+  <!-- درباره من -->
+  <section id="about" class="section">
+    <p class="section__eyebrow" data-reveal>درباره من</p>
+    <h2 class="section__title" data-reveal>ذهنی بین معادله و کد</h2>
+
+    <div class="about__grid">
+      <div class="glass about__bio" data-reveal>
+        <p>
+          من محمد مهدی هستم، دانش اموز رشتهٔ ریاضی و کامپیوتر؛ رشته‌ای که هر روز بین
+          اثبات یک قضیه و دیباگ کردن یک تابع در نوسان است. برایم ریاضیات زبان
+          دقیقِ فکر کردن است و برنامه‌نویسی، ابزاری برای زنده کردن همان فکر.
+        </p>
+        <p>
+          علاقهٔ اصلی‌ام ترکیب این دو دنیاست: از الگوریتم‌ها و ساختمان داده تا
+          یادگیری ماشین و بهینه‌سازی، جایی که پایه‌های ریاضی، تصمیم‌های
+          برنامه‌نویسی را معنادار می‌کنند.
+        </p>
+      </div>
+
+      <div class="about__chips" data-reveal>
+        <div class="glass chip">
+          <span class="chip__icon">🎓</span>
+          <div>
+            <strong>دانش اموز ریاضی و کامپیوتر</strong>
+            <p>مسیر مشترک نظریه و عمل</p>
+          </div>
+        </div>
+        <div class="glass chip">
+          <span class="chip__icon">🧠</span>
+          <div>
+            <strong>علاقه‌مند به هوش مصنوعی</strong>
+            <p>یادگیری ماشین و بهینه‌سازی</p>
+          </div>
+        </div>
+        <div class="glass chip">
+          <span class="chip__icon">📐</span>
+          <div>
+            <strong>عاشق حل مسئله</strong>
+            <p>از اثبات قضیه تا حل الگوریتمی</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- مهارت‌ها -->
+  <section id="skills" class="section">
+    <p class="section__eyebrow" data-reveal>مهارت‌ها</p>
+    <h2 class="section__title" data-reveal>ابزارهای فکر کردن و ساختن</h2>
+
+    <div class="skills__grid">
+      <div class="glass skills__card" data-reveal>
+        <h3><span class="skills__mark">∑</span> ریاضیات</h3>
+        <ul class="skillbars">
+          <li>
+            <div class="skillbars__label"><span>جبر خطی</span><span>70%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="70"></div></div>
+          </li>
+          <li>
+            <div class="skillbars__label"><span>آنالیز ریاضی</span><span>80%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="80"></div></div>
+          </li>
+          <li>
+            <div class="skillbars__label"><span>احتمالات و آمار</span><span>50%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="50"></div></div>
+          </li>
+          <li>
+            <div class="skillbars__label"><span>گراف و ترکیبیات</span><span>75%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="75"></div></div>
+          </li>
+          <li>
+            <div class="skillbars__label"><span>بهینه‌سازی</span><span>40%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="40"></div></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="glass skills__card" data-reveal>
+        <h3><span class="skills__mark">&lt;/&gt;</span> برنامه‌نویسی</h3>
+        <ul class="skillbars">
+          <li>
+            <div class="skillbars__label"><span>Python</span><span>60%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="60"></div></div>
+          </li>
+          <li>
+            <div class="skillbars__label"><span>JavaScript</span><span>78%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="78"></div></div>
+          </li>
+          <li>
+            <div class="skillbars__label"><span>C++</span><span>72%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="72"></div></div>
+          </li>
+          <li>
+            <div class="skillbars__label"><span>الگوریتم و ساختمان داده</span><span>66%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="66"></div></div>
+          </li>
+          <li>
+            <div class="skillbars__label"><span>یادگیری ماشین</span><span>68%</span></div>
+            <div class="skillbars__track"><div class="skillbars__fill" data-width="68"></div></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- پروژه‌ها -->
+  <section id="projects" class="section">
+    <p class="section__eyebrow" data-reveal>پروژه‌ها</p>
+    <h2 class="section__title" data-reveal>نمونه‌کارهای منتخب</h2>
+
+    <div class="projects__grid">
+      <article class="glass project-card" data-reveal data-tilt>
+        <div class="project-card__glow"></div>
+        <span class="project-card__tag">JavaScript · Canvas</span>
+        <h3>شبیه‌ساز تعاملی الگوریتم‌های گراف</h3>
+        <p>نمایش بصری و گام‌به‌گام الگوریتم‌های BFS، DFS و دایکسترا روی گراف‌های تصادفی برای درک بهتر نظریه گراف.</p>
+        <div class="project-card__stack">
+          <span>JavaScript</span><span>HTML Canvas</span><span>نظریه گراف</span>
+        </div>
+      </article>
+
+      <article class="glass project-card" data-reveal data-tilt>
+        <div class="project-card__glow"></div>
+        <span class="project-card__tag">Python · NumPy</span>
+        <h3>حل‌کننده دستگاه معادلات خطی</h3>
+        <p>ابزاری برای حل، تجزیه و تحلیل عددی دستگاه‌های معادلات خطی با استفاده از روش‌های جبر خطی محاسباتی.</p>
+        <div class="project-card__stack">
+          <span>Python</span><span>NumPy</span><span>جبر خطی</span>
+        </div>
+      </article>
+
+      <article class="glass project-card" data-reveal data-tilt>
+        <div class="project-card__glow"></div>
+        <span class="project-card__tag">Python · scikit-learn</span>
+        <h3>مدل پیش‌بینی با یادگیری ماشین</h3>
+        <p>ساخت و ارزیابی مدل‌های رگرسیون و طبقه‌بندی روی داده‌های واقعی، با تمرکز بر پایه‌های آماری مدل.</p>
+        <div class="project-card__stack">
+          <span>Python</span><span>scikit-learn</span><span>آمار</span>
+        </div>
+      </article>
+
+      <article class="glass project-card" data-reveal data-tilt>
+        <div class="project-card__glow"></div>
+        <span class="project-card__tag">Python · Pandas</span>
+        <h3>تحلیل آماری داده‌های دانشگاهی</h3>
+        <p>پاک‌سازی، تحلیل و تجسم داده‌های نمرات و درس‌ها برای استخراج الگوهای معنادار آماری.</p>
+        <div class="project-card__stack">
+          <span>Python</span><span>Pandas</span><span>تجسم داده</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- تماس -->
+  <section id="contact" class="section section--contact">
+    <p class="section__eyebrow" data-reveal>تماس</p>
+    <h2 class="section__title" data-reveal>بیایید صحبت کنیم</h2>
+    <p class="section__desc" data-reveal>
+      برای همکاری روی پروژه، تبادل نظر دربارهٔ ریاضی و کد، یا هر پیشنهاد دیگری، خوشحال می‌شوم پیام بگیرم.
+    </p>
+
+    <div class="contact__grid" data-reveal>
+      <a href="mailto:mamad.nt@example.com" class="glass contact__card">
+        <span class="contact__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v11A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5v-11Z"/><path d="m4 6 8 6.5L20 6"/></svg>
+        </span>
+        <div>
+          <strong>ایمیل</strong>
+          <p dir="ltr">nadrym107
+            @gmail.com
+          </p>
+        </div>
+      </a>
+
+      <a href="tel:+989120000000" class="glass contact__card">
+        <span class="contact__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 2 6a2 2 0 0 1 2-2Z"/></svg>
+        </span>
+        <div>
+          <strong>شماره تماس</strong>
+          <p dir="ltr">+98 936 734 3128</p>
+        </div>
+      </a>
+
+      <a href="https://t.me/mamad_nt" target="_blank" rel="noopener" class="glass contact__card">
+        <span class="contact__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m21 4-19 8.2 6 2.1M21 4 15.5 20l-3.6-6.9M21 4 8 13.4"/></svg>
+        </span>
+        <div>
+          <strong>تلگرام</strong>
+          <p dir="ltr">@mamadnt051</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> MAMAD NT — طراحی شده با ریاضی، کد و کمی شیشه.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
